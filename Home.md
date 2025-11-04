@@ -1,7 +1,18 @@
-Welcome to the ai-class-markdown-streamlit wiki!
-[新規 テキスト ドキュメント.md](https://github.com/user-attachments/files/23324362/default.md)
+# Streamlit チュートリアル説明資料
 
+本資料は、Streamlit の基本的な5つのコンポーネントについて、  
+それぞれ3つ以上のウィジェットをコード例付きで解説したチュートリアルです。
 
-### fajkjfkajfaj
-## fjkakfja
-# jfa
+---
+
+## 1. テキスト表示コンポーネント
+
+テキスト表示コンポーネントは、アプリ内で説明やタイトル、見出しを表示するために使用します。
+
+### 1-1. `st.title()`
+**概要:**  
+ページのタイトルを大きく表示します。アプリの主題を示す際に使用します。
+
+```python
+import streamlit as st
+st.title("売上分析アプリ")
