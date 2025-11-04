@@ -15,8 +15,8 @@
 
 ```python
 import streamlit as st  
-st.title("売上分析アプリ")
-
+st.title("売上分析アプリ")  
+```
 ### 1-2. `st.header()`
 **概要:**  
 大きめの見出しを表示します。章やセクションを分けるときに使います。
