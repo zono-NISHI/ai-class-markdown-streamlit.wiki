@@ -42,11 +42,13 @@ st.subheader("1-1. 支店別売上比較")
 
 ### 1-4. `st.write()`
 **概要:**  
-中見出しを表示します。
+テキストや変数・データフレームなどを簡単に出力できます。
 
 ```python
 import streamlit as st  
-st.subheader("1-1. 支店別売上比較")
+st.write("これは write() で出力したテキストです。")
+st.write({"店舗A": 100, "店舗B": 200})
+
 ```
 
 
