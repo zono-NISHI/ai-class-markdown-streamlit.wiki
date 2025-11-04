@@ -40,6 +40,17 @@ st.subheader("1-1. 支店別売上比較")
 
 
 
+### 1-4. `st.write()`
+**概要:**  
+中見出しを表示します。
+
+```python
+import streamlit as st  
+st.subheader("1-1. 支店別売上比較")
+```
+
+
+
 
 
 
