@@ -15,7 +15,7 @@
 
 ```python
 import streamlit as st  
-st.title("売上分析アプリ")
+st.title("売上分析アプリ")```
 
 ### 1-2. `st.header()`
 **概要:**  
