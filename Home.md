@@ -14,5 +14,5 @@
 ページのタイトルを大きく表示します。アプリの主題を示す際に使用します。
 
 ```python
-import streamlit as st
+import streamlit as st  
 st.title("売上分析アプリ")
