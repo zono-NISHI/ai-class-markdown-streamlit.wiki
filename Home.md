@@ -17,6 +17,8 @@
 import streamlit as st  
 st.title("売上分析アプリ")  
 ```
+
+
 ### 1-2. `st.header()`
 **概要:**  
 大きめの見出しを表示します。章やセクションを分けるときに使います。
@@ -24,4 +26,22 @@ st.title("売上分析アプリ")
 ```python
 import streamlit as st  
 st.header("1. 今月の売上状況")
+```
+
+
+### 1-3. `st.subheader()`
+**概要:**  
+中見出しを表示します。
+
+```python
+import streamlit as st  
+st.subheader("1-1. 支店別売上比較")
+```
+
+
+
+
+
+
+
 
