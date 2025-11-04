@@ -48,8 +48,28 @@ st.subheader("1-1. 支店別売上比較")
 import streamlit as st  
 st.write("これは write() で出力したテキストです。")
 st.write({"店舗A": 100, "店舗B": 200})
+```
+
+
+
+
+
+### 1-5. `st.markdown()`
+**概要:**  
+Markdown 記法を使って太字・箇条書きなどを整形できます。
+
+```python
+import streamlit as st  
+st.markdown("""
+**目的**  
+このアプリでは、売上データを可視化します。
+
+- 日次推移の確認
+- 店舗別比較
+""")
 
 ```
+
 
 
 
