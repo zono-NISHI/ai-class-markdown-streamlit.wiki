@@ -263,9 +263,76 @@ with tab2:
 
 
 
+---
 
 
 
+## 5. ステータス表示コンポーネント
+
+アプリの状態（成功・失敗・注意など）をユーザーに伝えるためのコンポーネントです。
+
+### 5-1. `st.success()`
+**概要:**  
+処理の成功を緑色で表示します。
+
+```python
+import streamlit as st  
+st.success("登録が完了しました！")
+
+```
+
+
+### 5-2. `st.error()`
+**概要:**  
+エラーや失敗を赤色で表示します。
+
+```python
+import streamlit as st  
+st.error("エラーが発生しました。入力内容を確認してください。")
+
+```
+
+
+### 5-3. `st.warning()`
+**概要:**  
+注意を促す黄色のメッセージを表示します。
+
+```python
+import streamlit as st  
+st.warning("この機能はテスト中です。")
+
+```
+
+
+
+### 5-4. `st.info()`
+**概要:**  
+補足情報を青色のボックスで表示します。
+
+```python
+import streamlit as st  
+st.info("このアプリは学習目的で作成されています。")
+
+```
+
+
+
+
+
+### 5-5. `st.progress()`
+**概要:**  
+進捗バーを表示して処理の進行状況を示します。
+
+```python
+import streamlit as st  
+import time
+progress_bar = st.progress(0)
+for i in range(100):
+    time.sleep(0.02)
+    progress_bar.progress(i + 1)
+st.success("処理が完了しました。")
+
+```
 
 
 
