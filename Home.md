@@ -130,7 +130,72 @@ st.metric(label="売上高", value="¥1,000,000", delta="+5%")
 
 
 
+---
 
+## 3. 入力ウィジェット（インタラクティブコンポーネント）
+
+ユーザーからの入力を受け取り、処理を動的に変えるためのコンポーネントです。
+
+### 3-1. `st.text_input()`
+**概要:**  
+テキスト入力欄を表示します。
+
+```python
+import streamlit as st  
+name = st.text_input("あなたの名前を入力してください")
+st.write("入力された名前:", name)
+```
+
+
+### 3-2. `st.number_input()`
+**概要:**  
+数値を入力する欄を表示します。
+
+```python
+import streamlit as st  
+age = st.number_input("年齢を入力してください", min_value=0, max_value=120, value=20)
+st.write(f"あなたの年齢は {age} 歳です。")
+```
+
+
+### 3-3. `st.selectbox()`
+**概要:**  
+リストから1つ選択できるドロップダウンを表示します。
+
+```python
+import streamlit as st  
+option = st.selectbox("好きな言語を選んでください", ["Python", "Java", "C++"])
+st.write("選択された言語:", option)
+```
+
+
+
+### 3-4. `st.slider()`
+**概要:**  
+スライダーで数値を入力できます。
+
+```python
+import streamlit as st  
+level = st.slider("学習量（0〜100）", 0, 100, 50)
+st.write("現在の学習量:", level)
+```
+
+
+
+
+
+### 3-5. `st.button()`
+**概要:**  
+ボタンを押したときに処理を実行します。
+
+```python
+import streamlit as st  
+if st.button("送信"):
+    st.success("ボタンが押されました！")
+```
+
+
+---
 
 
 
