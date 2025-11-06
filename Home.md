@@ -199,6 +199,76 @@ if st.button("送信"):
 
 
 
+## 4. レイアウトコンポーネント
+
+ページ上の要素を整理して見やすく配置するためのコンポーネントです。
+
+### 4-1. `st.columns()`
+**概要:**  
+複数のカラム（列）に分けて横並びに配置します。
+
+```python
+import streamlit as st  
+col1, col2 = st.columns(2)
+
+with col1:
+    st.write("左カラムの内容")
+
+with col2:
+    st.write("右カラムの内容")
+
+```
+
+
+### 4-2. `st.sidebar`
+**概要:**  
+画面左側のサイドバーにメニューや入力欄を配置します。
+
+```python
+import streamlit as st  
+st.sidebar.title("メニュー")
+page = st.sidebar.selectbox("ページ選択", ["ホーム", "設定", "分析"])
+st.write("選択中のページ:", page)
+
+```
+
+
+### 4-3. `st.expander()`
+**概要:**  
+詳細説明を折りたたんで非表示にできます。
+
+```python
+import streamlit as st  
+with st.expander("詳細を表示"):
+    st.write("ここに詳細説明を記述します。")
+
+```
+
+
+
+### 4-4. `st.tabs()`
+**概要:**  
+複数のタブを作成し、タブごとに内容を分けられます。
+
+```python
+import streamlit as st  
+tab1, tab2 = st.tabs(["データ", "グラフ"])
+
+with tab1:
+    st.write("ここに表を表示")
+with tab2:
+    st.write("ここにグラフを表示")
+
+```
+
+
+
+
+
+
+
+
+
 
 
 
