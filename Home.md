@@ -72,6 +72,68 @@ st.markdown("""
 
 
 
+## 2. データ表示コンポーネント
+
+表・JSON・数値などのデータを視覚的に表示するためのコンポーネントです。
+
+### 2-1. `st.table()`
+**概要:**  
+静的な表を表示します。
+
+```python
+import streamlit as st  
+import pandas as pd
+df = pd.DataFrame({
+    "Fruit": ["Apple", "Banana", "Orange"],
+    "Sales": [10, 20, 30]
+})
+st.table(df)
+
+```
+
+
+### 2-2. `st.dataframe()`
+**概要:**  
+動的な表を表示。並び替えやスクロールが可能です。
+
+```python
+import streamlit as st  
+st.dataframe(df)
+```
+
+
+### 2-3. `st.json()`
+**概要:**  
+JSON形式（辞書型）データを整形して表示します。
+
+```python
+import streamlit as st  
+st.json({
+    "name": "John",
+    "age": 25,
+    "skills": ["Python", "Streamlit", "SQL"]
+})
+```
+
+
+
+### 2-4. `st.metric()`
+**概要:**  
+KPI（数値）とその増減を表示します。
+
+```python
+import streamlit as st  
+st.metric(label="売上高", value="¥1,000,000", delta="+5%")
+```
+
+
+
+
+
+
+
+
+
 
 
 
